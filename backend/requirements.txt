@@ -1,0 +1,11 @@
+flask
+flask-cors
+azure-storage-blob
+azure-ai-documentintelligence
+azure-storage-blob
+python-dotenv
+flask
+flask-cors
+pyodbc
+openai
+google-generativeai
